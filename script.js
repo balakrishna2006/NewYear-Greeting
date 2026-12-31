@@ -79,9 +79,6 @@ $('#open').onclick = () => {
 };
 
 /* pact */
-const name = $('[data-key=me]');
-try { name.textContent = localStorage.getItem('myName') || 'Your Name'; } catch { }
-name.oninput = () => { try { localStorage.setItem('myName', name.textContent); } catch { } };
 $('#trophy').onclick = () => {
   for (let i = 0; i < 4; i++) setTimeout(launch, i * 200);
   $('#cheer').textContent = 'Go, both of you! Loser of the race still gets to admire the iPhone. 😄';
@@ -127,7 +124,7 @@ const chats = [
   ['me', 'Emm curry mi intlo'],
   ['her', 'Nik Endhuk'],
   ['me', 'Chepp'],
-  ['her','😒'],
+  ['her', '😒'],
   ['her', 'Pork'],
   ['me', 'Okay👍 tinu'],
   ['her', '😒']
