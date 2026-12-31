@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>A Little Universe for Charrita – 2027</title>
+    <link rel="icon" href="data:,">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader"><i>✦</i>
+        <p>Preparing something special for Charrita...</p>
+    </div>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <nav>
+        <a href="#home">Home</a><a href="#memory">Our Chats</a><a href="#letter">Letter</a><a href="#promise">Our
+            Promise</a><a href="#wishes">12 Wishes</a><a href="#final">Final Surprise</a>
+    </nav>
+    <button id="music" aria-pressed="false">♪ Music off</button>
+    <main>
+        <section id="home" class="page">
+            <p class="script">Dear Charrita...</p>
+            <h1 class="year">2027</h1>
+            <p>Before the year turns its page, I wanted to leave a little sparkle here — just for you.</p>
+            <a class="btn" href="#memory">Step Into Your 2027</a>
+        </section>
+
+        <section id="memory" class="page">
+            <h2>Our Story, So Far in Chats</h2>
+            <p>No big memories together yet. Just lots and lots of chat, and plenty of room for what comes next.</p>
+            <figure>
+                <div class="frame"><img src="assets/charrita.png"
+                        alt="Charrita standing under a frangipani tree among fairy lights at night"></div>
+                <figcaption>A little memory, a lot of warmth.</figcaption>
+            </figure>
+            <div id="chat"></div>
+            <p class="script">Next chapter: memories outside the chat box.</p>
+            <a class="btn" href="#letter">There’s a letter for you</a>
+        </section>
+
+        <section id="letter" class="page">
+            <h2>A Surprise Letter</h2>
+            <div id="env">
+                <div class="flap"></div><span class="seal">C</span>
+            </div>
+            <button class="btn" id="open">Open Your Letter</button>
+            <article id="paper" hidden></article>
+        </section>
+
+        <section id="promise" class="page">
+            <p class="script">Remember Our Little Pact?</p>
+            <h2>THE FIRST-JOB iPHONE CHALLENGE 📱</h2>
+            <div class="phone">
+                <div><small>Incoming</small><b>Offer Letter 💌</b><small>Next stop: iPhone shop</small></div>
+            </div>
+            <p>We promised each other that whoever gets their first job first will buy an iPhone.</p>
+            <p>Now it's time to work hard, chase our dreams, and make this little promise come true!</p>
+            <p>May the first offer letter arrive soon — and may the iPhone shopping be legendary!</p>
+            <div class="racers">
+                <div class="card">
+                    <h3 contenteditable="true" spellcheck="false" data-key="me">Your Name</h3>
+                    <ol>
+                        <li>Sharpen the résumé</li>
+                        <li>Survive the interviews</li>
+                        <li>Get the offer</li>
+                    </ol>
+                </div>
+                <div class="card">
+                    <h3>Charrita</h3>
+                    <ol>
+                        <li>Sharpen the résumé</li>
+                        <li>Survive the interviews</li>
+                        <li>Get the offer</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="track"><span>🏃</span><span>🏃‍♀️</span><b>🏁</b></div>
+            <button class="btn" id="trophy">🏆 Cheer for both of us</button>
+            <p id="cheer" aria-live="polite"></p>
+            <div class="badge">Promise Made. Promise Remembered.</div>
+        </section>
+
+        <section id="wishes" class="page">
+            <h2>12 Months – 12 Wishes</h2>
+            <p>Tap a month to turn it over.</p>
+            <div id="cards"></div>
+        </section>
+
+        <section id="final" class="page">
+            <h2>Here's to you, Charrita.</h2>
+            <p>May 2027 be gentle when it needs to be, extraordinary when you least expect it, and wonderful in all the
+                ways you deserve.</p>
+            <button class="btn" id="wish">MAKE A LITTLE WISH ✨</button>
+            <div id="reveal" hidden>
+                <div class="year">2027</div>
+                <p class="script">Some people make life brighter just by being in it. Keep shining, Charrita. ❤️</p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
