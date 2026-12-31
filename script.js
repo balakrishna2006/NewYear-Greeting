@@ -122,7 +122,8 @@ $('#music').onclick = e => {
 /* our chats: replace with real messages. who: 'me' or 'her' */
 const chats = [
   ['me', 'Emm curry mi intlo'],
-  ['her', 'Nik Endhuk'],
+  ['her', 'Nek Endhuk'],
+  ['me','Uke'],
   ['me', 'Chepp'],
   ['her', '😒'],
   ['her', 'Pork'],
